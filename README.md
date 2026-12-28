@@ -3,7 +3,7 @@
 <p align="center"><strong>Control de volumen por persona y por directo en BetterDiscord.</strong></p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/jvlpe/voxdial/main/VoxDial.plugin.js">Descargar VoxDial.plugin.js</a> ·
+  <a href="https://github.com/jvlpe/voxdial/releases/latest/download/VoxDial.plugin.js">Descargar VoxDial.plugin.js</a> ·
   <a href="#instalación">Instalación</a> ·
   <a href="#uso">Uso</a>
 </p>
@@ -12,7 +12,7 @@ No encontraba ningún plugin de volumen para BetterDiscord que me funcionara bie
 
 ## Instalación
 
-1. Descarga [VoxDial.plugin.js](https://raw.githubusercontent.com/jvlpe/voxdial/main/VoxDial.plugin.js).
+1. Descarga [VoxDial.plugin.js](https://github.com/jvlpe/voxdial/releases/latest/download/VoxDial.plugin.js).
 2. En Discord, abre **Ajustes de usuario → BetterDiscord → Plugins → Abrir carpeta de plugins**.
 3. Copia el archivo en esa carpeta y activa **VoxDial**.
 4. Si tienes **BetterVolume** o la versión local anterior, **QuickVolume**, desactívala para evitar conflictos entre controles de volumen.
